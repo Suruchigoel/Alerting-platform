@@ -182,17 +182,4 @@ You should see:
 Server is working!
 ```
 
----
 
-## 👩‍💻 Author
-
-**Suruchi Goel**
-🎓 Computer Science & Engineering, PIET
-💻 Skills: Node.js, Express.js, MongoDB, Swagger, Docker, JavaScript
-📫 [LinkedIn](https://www.linkedin.com/in/suruchigoel)
-
----
-
-## 📜 License
-
-This project is licensed under the MIT License.
